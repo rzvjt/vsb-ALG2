@@ -49,7 +49,3 @@ Each `*Test.cpp` is compiled together with the other `.cpp` files in its folder.
 - **Knapsack**: 0-1 knapsack, each item used at most once (DP), O(n · W).
 - **NQueen**: all placements of N non-attacking queens (backtracking), and the ones distinct up to symmetry.
 - **Parquet**: number of ways to tile an m x n floor with 1x2 planks (bitmask DP).
-
-## License
-
-MIT.
